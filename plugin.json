@@ -46,5 +46,7 @@
         "termsOfServiceURL": "https://androidnexus.ai/terms-of-service"
       }
     }
-  }
+  },
+  "repository": "https://github.com/devicenexus/androidnexus-ai-plugins",
+  "license": "MIT"
 }
