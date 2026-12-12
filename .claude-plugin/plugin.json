@@ -1,0 +1,27 @@
+{
+  "name": "androidnexus",
+  "displayName": "AndroidNexus",
+  "version": "0.1.0",
+  "description": "Android device management (MDM) for Android Enterprise fleets: check fit and device support, plan enrollment and kiosks, then investigate and remotely view your devices.",
+  "author": {
+    "name": "DeviceNexus, Inc.",
+    "email": "support@androidnexus.ai",
+    "url": "https://androidnexus.ai"
+  },
+  "homepage": "https://androidnexus.ai",
+  "keywords": [
+    "android",
+    "mdm",
+    "emm",
+    "android-enterprise",
+    "kiosk",
+    "zero-touch",
+    "knox",
+    "fleet",
+    "remote-control"
+  ],
+  "icon": "./assets/logo.png",
+  "privacyPolicyUrl": "https://devicenexus.ai/privacy-policy",
+  "termsOfServiceUrl": "https://androidnexus.ai/terms-of-service",
+  "supportUrl": "https://androidnexus.ai/support"
+}

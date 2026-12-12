@@ -1,0 +1,11 @@
+{
+  "name": "androidnexus",
+  "version": "0.1.0",
+  "description": "Android device management (MDM) for Android Enterprise fleets: check fit and device support, plan enrollment and kiosks, then investigate and remotely view your devices.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "androidnexus": {
+      "httpUrl": "https://api.androidnexus.ai/mcp"
+    }
+  }
+}

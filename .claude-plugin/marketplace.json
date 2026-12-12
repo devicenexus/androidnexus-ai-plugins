@@ -1,0 +1,17 @@
+{
+  "name": "androidnexus-plugins",
+  "owner": {
+    "name": "DeviceNexus, Inc.",
+    "email": "support@androidnexus.ai",
+    "url": "https://androidnexus.ai"
+  },
+  "description": "Android device management (MDM) for Android Enterprise fleets: check fit and device support, plan enrollment and kiosks, then investigate and remotely view your devices.",
+  "plugins": [
+    {
+      "name": "androidnexus",
+      "source": "./",
+      "description": "Android device management (MDM) for Android Enterprise fleets: check fit and device support, plan enrollment and kiosks, then investigate and remotely view your devices.",
+      "category": "productivity"
+    }
+  ]
+}
