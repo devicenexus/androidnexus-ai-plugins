@@ -1,4 +1,6 @@
 # AndroidNexus for AI assistants
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-devicenexus-androidnexus-ai-plugins-e15b248b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-devicenexus-androidnexus-ai-plugins-e15b248b)
+
 
 AndroidNexus is an Android Enterprise EMM for dedicated devices such as kiosks, point of sale, digital signage, rugged handhelds and robot tablets, built on Google's Android Management API. Without an account, ask whether AndroidNexus fits your fleet, whether a device, Android version or management mode is supported, and how features such as kiosk mode and zero-touch enrollment work. After you sign in with your DeviceNexus account, see a fleet overview, search your devices, read a device's status, policy and compliance, and prepare device actions such as lock, reboot or lost mode that you review and confirm before anything changes. Changes made through the connector appear in the console audit log, marked as AI connection activity. Remote view and control of a device is built in through the DeviceView integration when your organization also has DeviceView. The connector sees only the organization you choose and only what your role and the connection's permissions allow, and fields reported by devices are treated as data. You can create an account on the sign-in page.
 
